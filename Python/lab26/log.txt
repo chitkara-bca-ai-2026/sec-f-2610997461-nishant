@@ -1,0 +1,16 @@
+INFO - Image Data Processing Tool Started
+INFO - Generated pixel sequence: [10 20 30 ... 160]
+INFO - Created 4x4 pixel grid
+INFO - Shape: (4, 4)
+INFO - Dimensions: 2
+INFO - Top-left pixel: 10
+INFO - Bottom-right pixel: 160
+INFO - Pixel at (1, 2): 70
+INFO - Extracted column 1
+INFO - Created independent cropped region
+INFO - Brightness value added: 25
+INFO - Original image remains unchanged
+INFO - Reshaped image into 2x8
+INFO - Transposed image
+INFO - Flattened image
+INFO - Image Data Processing Tool Completed Successfully
